@@ -6,3 +6,4 @@ python-dotenv
 datasets
 google-genai
 joblib
+streamlit
