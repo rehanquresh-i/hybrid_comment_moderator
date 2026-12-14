@@ -1,0 +1,4 @@
+System,F1_Score,Precision,Recall,False_Positives,False_Negatives,Identity_Term_FP,Avg_Latency_ms,LLM_Calls,Est_Cost_10k_USD
+ML-Only,0.3429,0.4,0.3,9,14,6,0.6,0,0.0
+LLM-Only,0.4516,0.6364,0.35,4,13,3,1165.3,100,1.54
+Hybrid,0.5333,0.8,0.4,2,12,2,292.2,31,0.52

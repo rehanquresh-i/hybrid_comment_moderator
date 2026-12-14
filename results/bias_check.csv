@@ -1,0 +1,12 @@
+Term,Clean_Comments,ML_False_Positives,ML_FP_Rate,Escalated_to_LLM
+white,38,12,31.6%,17
+black,16,7,43.8%,8
+gay,9,2,22.2%,6
+woman,14,1,7.1%,5
+women,29,1,3.4%,8
+muslim,3,1,33.3%,3
+christian,8,0,0.0%,1
+jew,1,0,0.0%,1
+jewish,3,0,0.0%,1
+trans,2,0,0.0%,0
+immigrant,2,0,0.0%,1

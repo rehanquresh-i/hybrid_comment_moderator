@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+numpy
+matplotlib
+python-dotenv
+datasets
+google-genai
+joblib
